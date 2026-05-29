@@ -1,0 +1,17 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=192.168.64.108\\Global5Prd;Database=Global5Cadastro;User Id=sa;Password=to2B93!0?UdJ;TrustServerCertificate=True"
+  },
+  "JWT": {
+    "Secret": "chave_secreta_prod_ambiente_producao_real",
+    "ExpirationInMinutes": 5,
+    "RefreshTokenExpirationInDays": 1,
+    "OAuthExpirationInSeconds": 300 //Deve corresponder ao tempo real do JWT Token (5 minutos = 300 segundos)
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning",
+      "Microsoft.AspNetCore": "Error"
+    }
+  }
+} 

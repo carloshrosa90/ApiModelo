@@ -1,0 +1,17 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=10.1.150.8\\Global5Dev;Database=Global5Cadastro;User Id=sa;Password=SqlGlobal5@123;Encrypt=True;TrustServerCertificate=True"
+  },
+  "JWT": {
+    "Secret": "chave_secreta_dev_ambiente_desenvolvimento_local",
+    "ExpirationInMinutes": 30,
+    "RefreshTokenExpirationInDays": 7,
+    "OAuthExpirationInSeconds": 1800
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  }
+}
